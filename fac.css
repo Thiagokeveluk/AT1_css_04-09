@@ -1,0 +1,27 @@
+.menu {
+  display: flex;
+  background-color: black;
+  justify-content: center;
+  gap: 29px;
+  align-items: center;
+  height: 50px;
+ }
+a {
+  flex : 1;
+  color: white;
+  text-align: center;
+  font-size: large;
+  transition: color 0.3s;
+  }
+.card{
+  background-color: lightslategray;
+  text-align: center;
+  font-family: Arial;
+  width: 300px;
+  padding: 20px;
+  border-radius: 15px;
+}
+a:hover {
+  color: orange; /* color muda a cor do texto */
+  cursor: pointer;
+}
